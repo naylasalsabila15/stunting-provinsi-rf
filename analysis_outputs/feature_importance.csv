@@ -1,0 +1,11 @@
+feature,display_label,rank,importance
+anc_k4,ANC K4 (%),2,0.17219199850960404
+ibu_usia_muda,Persentase Ibu Hamil <21 Tahun (%),3,0.15304647869481824
+tablet_tambah_darah,TTD Diminum ?90 Tablet (%),7,0.07319758528576145
+akses_air_minum,Akses Air Minum Layak Dasar (%),1,0.18027001418601413
+akses_sanitasi,Akses Sanitasi Layak Sendiri (%),6,0.07916103903043567
+bantuan_beras,Penerima Program Bantuan Beras (%),9,0.04126634745471842
+persen_miskin,Persentase Penduduk Miskin (P0) Menurut Provinsi dan Daerah (Persen),4,0.10538162394769764
+pengeluaran_per_kapita,Pengeluaran,5,0.09649229023339473
+rata_lama_sekolah,Rata-Rata Lama Sekolah Penduduk Umur 15 Tahun ke Atas Menurut Provinsi,10,0.026243939081049883
+prevalensi_pou,Ketidak Cukupan Pangan (2024),8,0.07274868357650581

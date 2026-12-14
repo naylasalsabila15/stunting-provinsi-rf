@@ -1,0 +1,153 @@
+model,sample_index,province,actual,predicted,chronic_probability,selected_parameters
+Random Forest,0,ACEH,1,1,0.5999688175251168,"{""max_depth"":3,""min_samples_leaf"":1,""n_estimators"":50}"
+Random Forest,1,SUMATERA UTARA,1,1,0.6197163671303568,"{""max_depth"":3,""min_samples_leaf"":1,""n_estimators"":50}"
+Random Forest,2,SUMATERA BARAT,1,0,0.36648648648648646,"{""max_depth"":5,""min_samples_leaf"":1,""n_estimators"":50}"
+Random Forest,3,RIAU,1,0,0.3627805433261671,"{""max_depth"":3,""min_samples_leaf"":1,""n_estimators"":50}"
+Random Forest,4,JAMBI,0,1,0.7036853492079183,"{""max_depth"":3,""min_samples_leaf"":1,""n_estimators"":50}"
+Random Forest,5,SUMATERA SELATAN,0,1,0.88,"{""max_depth"":5,""min_samples_leaf"":1,""n_estimators"":50}"
+Random Forest,6,BENGKULU,0,1,0.7891906924356653,"{""max_depth"":3,""min_samples_leaf"":1,""n_estimators"":50}"
+Random Forest,7,LAMPUNG,0,1,0.5434920634920635,"{""max_depth"":5,""min_samples_leaf"":1,""n_estimators"":50}"
+Random Forest,8,KEP. BANGKA BELITUNG,1,0,0.48324754599745495,"{""max_depth"":5,""min_samples_leaf"":2,""n_estimators"":50}"
+Random Forest,9,KEP. RIAU,0,0,0.2206020743597305,"{""max_depth"":3,""min_samples_leaf"":2,""n_estimators"":100}"
+Random Forest,10,DKI JAKARTA,0,0,0.3857188519243314,"{""max_depth"":5,""min_samples_leaf"":1,""n_estimators"":50}"
+Random Forest,11,JAWA BARAT,0,0,0.41338829834984553,"{""max_depth"":5,""min_samples_leaf"":2,""n_estimators"":200}"
+Random Forest,12,JAWA TENGAH,0,0,0.3225350168091633,"{""max_depth"":5,""min_samples_leaf"":1,""n_estimators"":200}"
+Random Forest,13,DI YOGYAKARTA,0,0,0.25305079800131436,"{""max_depth"":5,""min_samples_leaf"":1,""n_estimators"":200}"
+Random Forest,14,JAWA TIMUR,0,0,0.2932786273901202,"{""max_depth"":5,""min_samples_leaf"":2,""n_estimators"":200}"
+Random Forest,15,BANTEN,1,0,0.149138191947466,"{""max_depth"":3,""min_samples_leaf"":1,""n_estimators"":200}"
+Random Forest,16,BALI,0,0,0.29734012488335004,"{""max_depth"":3,""min_samples_leaf"":1,""n_estimators"":50}"
+Random Forest,17,NUSA TENGGARA BARAT,1,0,0.41514563106796115,"{""max_depth"":5,""min_samples_leaf"":1,""n_estimators"":200}"
+Random Forest,18,NUSA TENGGARA TIMUR,1,1,0.82,"{""max_depth"":5,""min_samples_leaf"":1,""n_estimators"":50}"
+Random Forest,19,KALIMANTAN BARAT,1,1,0.94,"{""max_depth"":5,""min_samples_leaf"":1,""n_estimators"":50}"
+Random Forest,20,KALIMANTAN TENGAH,1,1,0.7889886587659966,"{""max_depth"":3,""min_samples_leaf"":3,""n_estimators"":50}"
+Random Forest,21,KALIMANTAN SELATAN,1,1,0.5239759315443133,"{""max_depth"":3,""min_samples_leaf"":2,""n_estimators"":50}"
+Random Forest,22,KALIMANTAN TIMUR,1,0,0.21521625516678494,"{""max_depth"":3,""min_samples_leaf"":2,""n_estimators"":50}"
+Random Forest,23,KALIMANTAN UTARA,0,1,0.8612222222222222,"{""max_depth"":3,""min_samples_leaf"":1,""n_estimators"":50}"
+Random Forest,24,SULAWESI UTARA,1,1,0.6027586206896551,"{""max_depth"":5,""min_samples_leaf"":1,""n_estimators"":50}"
+Random Forest,25,SULAWESI TENGAH,1,1,0.9599092928544982,"{""max_depth"":5,""min_samples_leaf"":1,""n_estimators"":200}"
+Random Forest,26,SULAWESI SELATAN,1,1,0.5961227806951738,"{""max_depth"":5,""min_samples_leaf"":1,""n_estimators"":200}"
+Random Forest,27,SULAWESI TENGGARA,1,1,0.8738893817492123,"{""max_depth"":5,""min_samples_leaf"":1,""n_estimators"":200}"
+Random Forest,28,GORONTALO,1,1,0.9954128440366972,"{""max_depth"":5,""min_samples_leaf"":1,""n_estimators"":50}"
+Random Forest,29,SULAWESI BARAT,1,1,0.9354128440366972,"{""max_depth"":5,""min_samples_leaf"":1,""n_estimators"":50}"
+Random Forest,30,MALUKU,1,1,0.8283720930232559,"{""max_depth"":5,""min_samples_leaf"":1,""n_estimators"":50}"
+Random Forest,31,MALUKU UTARA,1,1,0.9325893635571054,"{""max_depth"":5,""min_samples_leaf"":1,""n_estimators"":200}"
+Random Forest,32,PAPUA BARAT,1,1,0.995,"{""max_depth"":5,""min_samples_leaf"":1,""n_estimators"":200}"
+Random Forest,33,PAPUA BARAT DAYA,1,1,0.995,"{""max_depth"":5,""min_samples_leaf"":1,""n_estimators"":200}"
+Random Forest,34,PAPUA,1,1,0.995,"{""max_depth"":5,""min_samples_leaf"":1,""n_estimators"":200}"
+Random Forest,35,PAPUA SELATAN,1,1,0.975,"{""max_depth"":5,""min_samples_leaf"":1,""n_estimators"":200}"
+Random Forest,36,PAPUA TENGAH,1,0,0.47082690616335443,"{""max_depth"":3,""min_samples_leaf"":3,""n_estimators"":50}"
+Random Forest,37,PAPUA PEGUNUNGAN,1,1,0.854094395994521,"{""max_depth"":5,""min_samples_leaf"":2,""n_estimators"":200}"
+Logistic Regression,0,ACEH,1,0,0.3375337200474203,"{""C"":10}"
+Logistic Regression,1,SUMATERA UTARA,1,1,0.5159488176752038,"{""C"":10}"
+Logistic Regression,2,SUMATERA BARAT,1,1,0.6318706674379241,"{""C"":10}"
+Logistic Regression,3,RIAU,1,0,0.13350112780303536,"{""C"":100}"
+Logistic Regression,4,JAMBI,0,1,0.9542887601711512,"{""C"":10}"
+Logistic Regression,5,SUMATERA SELATAN,0,1,0.6201648780961382,"{""C"":100}"
+Logistic Regression,6,BENGKULU,0,1,0.9689491355729952,"{""C"":100}"
+Logistic Regression,7,LAMPUNG,0,0,0.21398478244156943,"{""C"":1}"
+Logistic Regression,8,KEP. BANGKA BELITUNG,1,0,0.315655595055842,"{""C"":1}"
+Logistic Regression,9,KEP. RIAU,0,0,0.01235558531795581,"{""C"":100}"
+Logistic Regression,10,DKI JAKARTA,0,0,0.11361535169870442,"{""C"":1}"
+Logistic Regression,11,JAWA BARAT,0,1,0.5782283202602875,"{""C"":1}"
+Logistic Regression,12,JAWA TENGAH,0,0,0.4585811065253451,"{""C"":100}"
+Logistic Regression,13,DI YOGYAKARTA,0,0,0.2932197576108891,"{""C"":10}"
+Logistic Regression,14,JAWA TIMUR,0,0,0.054821821855478445,"{""C"":100}"
+Logistic Regression,15,BANTEN,1,0,0.03742330789137766,"{""C"":10}"
+Logistic Regression,16,BALI,0,0,0.0028328809288768906,"{""C"":100}"
+Logistic Regression,17,NUSA TENGGARA BARAT,1,0,0.02856114313856235,"{""C"":10}"
+Logistic Regression,18,NUSA TENGGARA TIMUR,1,1,0.9999621157353442,"{""C"":10}"
+Logistic Regression,19,KALIMANTAN BARAT,1,1,0.9753447739307143,"{""C"":10}"
+Logistic Regression,20,KALIMANTAN TENGAH,1,1,0.9902065289412567,"{""C"":10}"
+Logistic Regression,21,KALIMANTAN SELATAN,1,1,0.596087984712226,"{""C"":10}"
+Logistic Regression,22,KALIMANTAN TIMUR,1,0,0.004969790913166704,"{""C"":100}"
+Logistic Regression,23,KALIMANTAN UTARA,0,1,0.9749454086077513,"{""C"":10}"
+Logistic Regression,24,SULAWESI UTARA,1,1,0.5714692690669405,"{""C"":100}"
+Logistic Regression,25,SULAWESI TENGAH,1,1,0.8531806112681317,"{""C"":10}"
+Logistic Regression,26,SULAWESI SELATAN,1,0,0.36127862086408613,"{""C"":100}"
+Logistic Regression,27,SULAWESI TENGGARA,1,1,0.9937835946695093,"{""C"":10}"
+Logistic Regression,28,GORONTALO,1,1,0.9790948455889626,"{""C"":10}"
+Logistic Regression,29,SULAWESI BARAT,1,1,0.99378804955089,"{""C"":10}"
+Logistic Regression,30,MALUKU,1,1,0.9550149789740938,"{""C"":10}"
+Logistic Regression,31,MALUKU UTARA,1,1,0.9976786592105386,"{""C"":10}"
+Logistic Regression,32,PAPUA BARAT,1,1,0.9994533976256839,"{""C"":10}"
+Logistic Regression,33,PAPUA BARAT DAYA,1,1,0.9999974330675854,"{""C"":10}"
+Logistic Regression,34,PAPUA,1,1,0.9562921140059568,"{""C"":10}"
+Logistic Regression,35,PAPUA SELATAN,1,1,0.9999995456957146,"{""C"":10}"
+Logistic Regression,36,PAPUA TENGAH,1,0,0.30533235533353226,"{""C"":10}"
+Logistic Regression,37,PAPUA PEGUNUNGAN,1,1,0.8334749893965161,"{""C"":10}"
+Decision Tree,0,ACEH,1,0,0.0802675585284281,"{""max_depth"":3,""min_samples_leaf"":1}"
+Decision Tree,1,SUMATERA UTARA,1,0,0.0,"{""max_depth"":5,""min_samples_leaf"":1}"
+Decision Tree,2,SUMATERA BARAT,1,0,0.05063291139240507,"{""max_depth"":3,""min_samples_leaf"":3}"
+Decision Tree,3,RIAU,1,0,0.0,"{""max_depth"":5,""min_samples_leaf"":2}"
+Decision Tree,4,JAMBI,0,1,1.0,"{""max_depth"":2,""min_samples_leaf"":1}"
+Decision Tree,5,SUMATERA SELATAN,0,1,1.0,"{""max_depth"":3,""min_samples_leaf"":1}"
+Decision Tree,6,BENGKULU,0,1,1.0,"{""max_depth"":2,""min_samples_leaf"":4}"
+Decision Tree,7,LAMPUNG,0,0,0.2972972972972973,"{""max_depth"":3,""min_samples_leaf"":4}"
+Decision Tree,8,KEP. BANGKA BELITUNG,1,0,0.0,"{""max_depth"":5,""min_samples_leaf"":1}"
+Decision Tree,9,KEP. RIAU,0,0,0.0,"{""max_depth"":5,""min_samples_leaf"":2}"
+Decision Tree,10,DKI JAKARTA,0,0,0.0,"{""max_depth"":5,""min_samples_leaf"":2}"
+Decision Tree,11,JAWA BARAT,0,0,0.12359550561797752,"{""max_depth"":3,""min_samples_leaf"":4}"
+Decision Tree,12,JAWA TENGAH,0,0,0.0,"{""max_depth"":5,""min_samples_leaf"":2}"
+Decision Tree,13,DI YOGYAKARTA,0,0,0.0,"{""max_depth"":5,""min_samples_leaf"":2}"
+Decision Tree,14,JAWA TIMUR,0,0,0.0,"{""max_depth"":5,""min_samples_leaf"":2}"
+Decision Tree,15,BANTEN,1,0,0.0,"{""max_depth"":2,""min_samples_leaf"":4}"
+Decision Tree,16,BALI,0,0,0.0,"{""max_depth"":5,""min_samples_leaf"":2}"
+Decision Tree,17,NUSA TENGGARA BARAT,1,0,0.0,"{""max_depth"":2,""min_samples_leaf"":4}"
+Decision Tree,18,NUSA TENGGARA TIMUR,1,1,1.0,"{""max_depth"":3,""min_samples_leaf"":4}"
+Decision Tree,19,KALIMANTAN BARAT,1,1,1.0,"{""max_depth"":3,""min_samples_leaf"":1}"
+Decision Tree,20,KALIMANTAN TENGAH,1,1,1.0,"{""max_depth"":3,""min_samples_leaf"":1}"
+Decision Tree,21,KALIMANTAN SELATAN,1,1,1.0,"{""max_depth"":3,""min_samples_leaf"":1}"
+Decision Tree,22,KALIMANTAN TIMUR,1,0,0.0,"{""max_depth"":5,""min_samples_leaf"":1}"
+Decision Tree,23,KALIMANTAN UTARA,0,0,0.2972972972972973,"{""max_depth"":5,""min_samples_leaf"":2}"
+Decision Tree,24,SULAWESI UTARA,1,0,0.0,"{""max_depth"":3,""min_samples_leaf"":4}"
+Decision Tree,25,SULAWESI TENGAH,1,1,1.0,"{""max_depth"":3,""min_samples_leaf"":4}"
+Decision Tree,26,SULAWESI SELATAN,1,0,0.0,"{""max_depth"":5,""min_samples_leaf"":2}"
+Decision Tree,27,SULAWESI TENGGARA,1,1,1.0,"{""max_depth"":3,""min_samples_leaf"":4}"
+Decision Tree,28,GORONTALO,1,1,1.0,"{""max_depth"":3,""min_samples_leaf"":4}"
+Decision Tree,29,SULAWESI BARAT,1,1,1.0,"{""max_depth"":3,""min_samples_leaf"":4}"
+Decision Tree,30,MALUKU,1,1,1.0,"{""max_depth"":3,""min_samples_leaf"":4}"
+Decision Tree,31,MALUKU UTARA,1,1,1.0,"{""max_depth"":3,""min_samples_leaf"":4}"
+Decision Tree,32,PAPUA BARAT,1,1,1.0,"{""max_depth"":3,""min_samples_leaf"":4}"
+Decision Tree,33,PAPUA BARAT DAYA,1,1,1.0,"{""max_depth"":3,""min_samples_leaf"":4}"
+Decision Tree,34,PAPUA,1,1,1.0,"{""max_depth"":3,""min_samples_leaf"":4}"
+Decision Tree,35,PAPUA SELATAN,1,1,1.0,"{""max_depth"":3,""min_samples_leaf"":4}"
+Decision Tree,36,PAPUA TENGAH,1,0,0.4186046511627906,"{""max_depth"":3,""min_samples_leaf"":4}"
+Decision Tree,37,PAPUA PEGUNUNGAN,1,1,1.0,"{""max_depth"":5,""min_samples_leaf"":1}"
+Dummy Classifier,0,ACEH,1,1,1.0,{}
+Dummy Classifier,1,SUMATERA UTARA,1,1,1.0,{}
+Dummy Classifier,2,SUMATERA BARAT,1,1,1.0,{}
+Dummy Classifier,3,RIAU,1,1,1.0,{}
+Dummy Classifier,4,JAMBI,0,1,1.0,{}
+Dummy Classifier,5,SUMATERA SELATAN,0,1,1.0,{}
+Dummy Classifier,6,BENGKULU,0,1,1.0,{}
+Dummy Classifier,7,LAMPUNG,0,1,1.0,{}
+Dummy Classifier,8,KEP. BANGKA BELITUNG,1,1,1.0,{}
+Dummy Classifier,9,KEP. RIAU,0,1,1.0,{}
+Dummy Classifier,10,DKI JAKARTA,0,1,1.0,{}
+Dummy Classifier,11,JAWA BARAT,0,1,1.0,{}
+Dummy Classifier,12,JAWA TENGAH,0,1,1.0,{}
+Dummy Classifier,13,DI YOGYAKARTA,0,1,1.0,{}
+Dummy Classifier,14,JAWA TIMUR,0,1,1.0,{}
+Dummy Classifier,15,BANTEN,1,1,1.0,{}
+Dummy Classifier,16,BALI,0,1,1.0,{}
+Dummy Classifier,17,NUSA TENGGARA BARAT,1,1,1.0,{}
+Dummy Classifier,18,NUSA TENGGARA TIMUR,1,1,1.0,{}
+Dummy Classifier,19,KALIMANTAN BARAT,1,1,1.0,{}
+Dummy Classifier,20,KALIMANTAN TENGAH,1,1,1.0,{}
+Dummy Classifier,21,KALIMANTAN SELATAN,1,1,1.0,{}
+Dummy Classifier,22,KALIMANTAN TIMUR,1,1,1.0,{}
+Dummy Classifier,23,KALIMANTAN UTARA,0,1,1.0,{}
+Dummy Classifier,24,SULAWESI UTARA,1,1,1.0,{}
+Dummy Classifier,25,SULAWESI TENGAH,1,1,1.0,{}
+Dummy Classifier,26,SULAWESI SELATAN,1,1,1.0,{}
+Dummy Classifier,27,SULAWESI TENGGARA,1,1,1.0,{}
+Dummy Classifier,28,GORONTALO,1,1,1.0,{}
+Dummy Classifier,29,SULAWESI BARAT,1,1,1.0,{}
+Dummy Classifier,30,MALUKU,1,1,1.0,{}
+Dummy Classifier,31,MALUKU UTARA,1,1,1.0,{}
+Dummy Classifier,32,PAPUA BARAT,1,1,1.0,{}
+Dummy Classifier,33,PAPUA BARAT DAYA,1,1,1.0,{}
+Dummy Classifier,34,PAPUA,1,1,1.0,{}
+Dummy Classifier,35,PAPUA SELATAN,1,1,1.0,{}
+Dummy Classifier,36,PAPUA TENGAH,1,1,1.0,{}
+Dummy Classifier,37,PAPUA PEGUNUNGAN,1,1,1.0,{}

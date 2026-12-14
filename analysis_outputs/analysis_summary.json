@@ -1,0 +1,565 @@
+{
+  "artifacts": [
+    "analysis_summary.json",
+    "nested_cv_predictions.csv",
+    "model_comparison.csv",
+    "selected_parameters_by_fold.csv",
+    "feature_importance.csv",
+    "shap_values.csv"
+  ],
+  "comparisons": {
+    "Decision Tree": {
+      "first_only_correct": 4,
+      "p_value": 0.6875,
+      "second_only_correct": 2
+    },
+    "Dummy Classifier": {
+      "first_only_correct": 7,
+      "p_value": 1.0,
+      "second_only_correct": 7
+    },
+    "Logistic Regression": {
+      "first_only_correct": 3,
+      "p_value": 1.0,
+      "second_only_correct": 2
+    }
+  },
+  "dataset": {
+    "chronic_count": 26,
+    "non_chronic_count": 12,
+    "observation_count": 38,
+    "predictor_count": 10,
+    "predictors": [
+      "anc_k4",
+      "ibu_usia_muda",
+      "tablet_tambah_darah",
+      "akses_air_minum",
+      "akses_sanitasi",
+      "bantuan_beras",
+      "persen_miskin",
+      "pengeluaran_per_kapita",
+      "rata_lama_sekolah",
+      "prevalensi_pou"
+    ],
+    "source_missing_count": 6
+  },
+  "interpretation": {
+    "candidate_scores": [
+      {
+        "accuracy": 0.6842105263157895,
+        "balanced_accuracy": 0.6794871794871795,
+        "chronic_recall": 0.6923076923076923,
+        "parameters": {
+          "max_depth": 3,
+          "min_samples_leaf": 1,
+          "n_estimators": 50
+        }
+      },
+      {
+        "accuracy": 0.6842105263157895,
+        "balanced_accuracy": 0.6794871794871795,
+        "chronic_recall": 0.6923076923076923,
+        "parameters": {
+          "max_depth": 3,
+          "min_samples_leaf": 2,
+          "n_estimators": 50
+        }
+      },
+      {
+        "accuracy": 0.6578947368421053,
+        "balanced_accuracy": 0.6602564102564102,
+        "chronic_recall": 0.6538461538461539,
+        "parameters": {
+          "max_depth": 3,
+          "min_samples_leaf": 3,
+          "n_estimators": 50
+        }
+      },
+      {
+        "accuracy": 0.6842105263157895,
+        "balanced_accuracy": 0.6794871794871795,
+        "chronic_recall": 0.6923076923076923,
+        "parameters": {
+          "max_depth": 5,
+          "min_samples_leaf": 1,
+          "n_estimators": 50
+        }
+      },
+      {
+        "accuracy": 0.6578947368421053,
+        "balanced_accuracy": 0.6602564102564102,
+        "chronic_recall": 0.6538461538461539,
+        "parameters": {
+          "max_depth": 5,
+          "min_samples_leaf": 2,
+          "n_estimators": 50
+        }
+      },
+      {
+        "accuracy": 0.6842105263157895,
+        "balanced_accuracy": 0.6794871794871795,
+        "chronic_recall": 0.6923076923076923,
+        "parameters": {
+          "max_depth": 5,
+          "min_samples_leaf": 3,
+          "n_estimators": 50
+        }
+      },
+      {
+        "accuracy": 0.6842105263157895,
+        "balanced_accuracy": 0.6794871794871795,
+        "chronic_recall": 0.6923076923076923,
+        "parameters": {
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "n_estimators": 50
+        }
+      },
+      {
+        "accuracy": 0.6578947368421053,
+        "balanced_accuracy": 0.6602564102564102,
+        "chronic_recall": 0.6538461538461539,
+        "parameters": {
+          "max_depth": null,
+          "min_samples_leaf": 2,
+          "n_estimators": 50
+        }
+      },
+      {
+        "accuracy": 0.6842105263157895,
+        "balanced_accuracy": 0.6794871794871795,
+        "chronic_recall": 0.6923076923076923,
+        "parameters": {
+          "max_depth": null,
+          "min_samples_leaf": 3,
+          "n_estimators": 50
+        }
+      },
+      {
+        "accuracy": 0.7105263157894737,
+        "balanced_accuracy": 0.6987179487179487,
+        "chronic_recall": 0.7307692307692307,
+        "parameters": {
+          "max_depth": 3,
+          "min_samples_leaf": 1,
+          "n_estimators": 100
+        }
+      },
+      {
+        "accuracy": 0.6842105263157895,
+        "balanced_accuracy": 0.6794871794871795,
+        "chronic_recall": 0.6923076923076923,
+        "parameters": {
+          "max_depth": 3,
+          "min_samples_leaf": 2,
+          "n_estimators": 100
+        }
+      },
+      {
+        "accuracy": 0.6578947368421053,
+        "balanced_accuracy": 0.6602564102564102,
+        "chronic_recall": 0.6538461538461539,
+        "parameters": {
+          "max_depth": 3,
+          "min_samples_leaf": 3,
+          "n_estimators": 100
+        }
+      },
+      {
+        "accuracy": 0.6842105263157895,
+        "balanced_accuracy": 0.6794871794871795,
+        "chronic_recall": 0.6923076923076923,
+        "parameters": {
+          "max_depth": 5,
+          "min_samples_leaf": 1,
+          "n_estimators": 100
+        }
+      },
+      {
+        "accuracy": 0.6842105263157895,
+        "balanced_accuracy": 0.6794871794871795,
+        "chronic_recall": 0.6923076923076923,
+        "parameters": {
+          "max_depth": 5,
+          "min_samples_leaf": 2,
+          "n_estimators": 100
+        }
+      },
+      {
+        "accuracy": 0.6578947368421053,
+        "balanced_accuracy": 0.6602564102564102,
+        "chronic_recall": 0.6538461538461539,
+        "parameters": {
+          "max_depth": 5,
+          "min_samples_leaf": 3,
+          "n_estimators": 100
+        }
+      },
+      {
+        "accuracy": 0.6578947368421053,
+        "balanced_accuracy": 0.6602564102564102,
+        "chronic_recall": 0.6538461538461539,
+        "parameters": {
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "n_estimators": 100
+        }
+      },
+      {
+        "accuracy": 0.6842105263157895,
+        "balanced_accuracy": 0.6794871794871795,
+        "chronic_recall": 0.6923076923076923,
+        "parameters": {
+          "max_depth": null,
+          "min_samples_leaf": 2,
+          "n_estimators": 100
+        }
+      },
+      {
+        "accuracy": 0.6578947368421053,
+        "balanced_accuracy": 0.6602564102564102,
+        "chronic_recall": 0.6538461538461539,
+        "parameters": {
+          "max_depth": null,
+          "min_samples_leaf": 3,
+          "n_estimators": 100
+        }
+      },
+      {
+        "accuracy": 0.7368421052631579,
+        "balanced_accuracy": 0.717948717948718,
+        "chronic_recall": 0.7692307692307693,
+        "parameters": {
+          "max_depth": 3,
+          "min_samples_leaf": 1,
+          "n_estimators": 200
+        }
+      },
+      {
+        "accuracy": 0.7368421052631579,
+        "balanced_accuracy": 0.717948717948718,
+        "chronic_recall": 0.7692307692307693,
+        "parameters": {
+          "max_depth": 3,
+          "min_samples_leaf": 2,
+          "n_estimators": 200
+        }
+      },
+      {
+        "accuracy": 0.7105263157894737,
+        "balanced_accuracy": 0.6987179487179487,
+        "chronic_recall": 0.7307692307692307,
+        "parameters": {
+          "max_depth": 3,
+          "min_samples_leaf": 3,
+          "n_estimators": 200
+        }
+      },
+      {
+        "accuracy": 0.7368421052631579,
+        "balanced_accuracy": 0.717948717948718,
+        "chronic_recall": 0.7692307692307693,
+        "parameters": {
+          "max_depth": 5,
+          "min_samples_leaf": 1,
+          "n_estimators": 200
+        }
+      },
+      {
+        "accuracy": 0.7368421052631579,
+        "balanced_accuracy": 0.717948717948718,
+        "chronic_recall": 0.7692307692307693,
+        "parameters": {
+          "max_depth": 5,
+          "min_samples_leaf": 2,
+          "n_estimators": 200
+        }
+      },
+      {
+        "accuracy": 0.7368421052631579,
+        "balanced_accuracy": 0.717948717948718,
+        "chronic_recall": 0.7692307692307693,
+        "parameters": {
+          "max_depth": 5,
+          "min_samples_leaf": 3,
+          "n_estimators": 200
+        }
+      },
+      {
+        "accuracy": 0.7105263157894737,
+        "balanced_accuracy": 0.6987179487179487,
+        "chronic_recall": 0.7307692307692307,
+        "parameters": {
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "n_estimators": 200
+        }
+      },
+      {
+        "accuracy": 0.7368421052631579,
+        "balanced_accuracy": 0.717948717948718,
+        "chronic_recall": 0.7692307692307693,
+        "parameters": {
+          "max_depth": null,
+          "min_samples_leaf": 2,
+          "n_estimators": 200
+        }
+      },
+      {
+        "accuracy": 0.7368421052631579,
+        "balanced_accuracy": 0.717948717948718,
+        "chronic_recall": 0.7692307692307693,
+        "parameters": {
+          "max_depth": null,
+          "min_samples_leaf": 3,
+          "n_estimators": 200
+        }
+      }
+    ],
+    "feature_importance_ordering": [
+      {
+        "display_label": "Akses Air Minum Layak Dasar (%)",
+        "feature": "akses_air_minum",
+        "importance": 0.18027001418601413,
+        "rank": 1
+      },
+      {
+        "display_label": "ANC K4 (%)",
+        "feature": "anc_k4",
+        "importance": 0.17219199850960404,
+        "rank": 2
+      },
+      {
+        "display_label": "Persentase Ibu Hamil <21 Tahun (%)",
+        "feature": "ibu_usia_muda",
+        "importance": 0.15304647869481824,
+        "rank": 3
+      },
+      {
+        "display_label": "Persentase Penduduk Miskin (P0) Menurut Provinsi dan Daerah (Persen)",
+        "feature": "persen_miskin",
+        "importance": 0.10538162394769764,
+        "rank": 4
+      },
+      {
+        "display_label": "Pengeluaran",
+        "feature": "pengeluaran_per_kapita",
+        "importance": 0.09649229023339473,
+        "rank": 5
+      },
+      {
+        "display_label": "Akses Sanitasi Layak Sendiri (%)",
+        "feature": "akses_sanitasi",
+        "importance": 0.07916103903043567,
+        "rank": 6
+      },
+      {
+        "display_label": "TTD Diminum ?90 Tablet (%)",
+        "feature": "tablet_tambah_darah",
+        "importance": 0.07319758528576145,
+        "rank": 7
+      },
+      {
+        "display_label": "Ketidak Cukupan Pangan (2024)",
+        "feature": "prevalensi_pou",
+        "importance": 0.07274868357650581,
+        "rank": 8
+      },
+      {
+        "display_label": "Penerima Program Bantuan Beras (%)",
+        "feature": "bantuan_beras",
+        "importance": 0.04126634745471842,
+        "rank": 9
+      },
+      {
+        "display_label": "Rata-Rata Lama Sekolah Penduduk Umur 15 Tahun ke Atas Menurut Provinsi",
+        "feature": "rata_lama_sekolah",
+        "importance": 0.026243939081049883,
+        "rank": 10
+      }
+    ],
+    "scope": "Full-data fit is interpretation-only; comparative performance uses outer predictions.",
+    "selected_candidate_index": 18,
+    "selected_parameters": {
+      "max_depth": 3,
+      "min_samples_leaf": 1,
+      "n_estimators": 200
+    }
+  },
+  "metadata": {
+    "dataset_filename": "Data Stunting.csv",
+    "inner_validation": "5-fold stratified cross-validation",
+    "outer_validation": "Leave-One-Out Cross-Validation",
+    "positive_class": 1,
+    "random_seed": 42,
+    "reference_year": 2024,
+    "threshold": 20.0
+  },
+  "models": {
+    "Decision Tree": {
+      "accuracy": 0.631578947368421,
+      "accuracy_wilson_95": null,
+      "auc_roc": 0.6490384615384615,
+      "balanced_accuracy": 0.6634615384615384,
+      "chronic_f1": 0.6818181818181818,
+      "chronic_precision": 0.8333333333333334,
+      "chronic_recall": 0.5769230769230769,
+      "chronic_recall_wilson_95": null,
+      "fn": 11,
+      "fp": 3,
+      "model": "Decision Tree",
+      "tn": 9,
+      "tp": 15
+    },
+    "Dummy Classifier": {
+      "accuracy": 0.6842105263157895,
+      "accuracy_wilson_95": null,
+      "auc_roc": 0.5,
+      "balanced_accuracy": 0.5,
+      "chronic_f1": 0.8125,
+      "chronic_precision": 0.6842105263157895,
+      "chronic_recall": 1.0,
+      "chronic_recall_wilson_95": null,
+      "fn": 0,
+      "fp": 12,
+      "model": "Dummy Classifier",
+      "tn": 0,
+      "tp": 26
+    },
+    "Logistic Regression": {
+      "accuracy": 0.6578947368421053,
+      "accuracy_wilson_95": null,
+      "auc_roc": 0.7115384615384616,
+      "balanced_accuracy": 0.6378205128205128,
+      "chronic_f1": 0.7346938775510204,
+      "chronic_precision": 0.782608695652174,
+      "chronic_recall": 0.6923076923076923,
+      "chronic_recall_wilson_95": null,
+      "fn": 8,
+      "fp": 5,
+      "model": "Logistic Regression",
+      "tn": 7,
+      "tp": 18
+    },
+    "Random Forest": {
+      "accuracy": 0.6842105263157895,
+      "accuracy_wilson_95": [
+        0.5254424010939046,
+        0.8091539632440382
+      ],
+      "auc_roc": 0.7307692307692307,
+      "balanced_accuracy": 0.657051282051282,
+      "chronic_f1": 0.76,
+      "chronic_precision": 0.7916666666666666,
+      "chronic_recall": 0.7307692307692307,
+      "chronic_recall_wilson_95": [
+        0.5391695962082381,
+        0.8629555167798162
+      ],
+      "fn": 7,
+      "fp": 5,
+      "model": "Random Forest",
+      "tn": 7,
+      "tp": 19
+    }
+  },
+  "random_forest": {
+    "accuracy_wilson_95": [
+      0.5254424010939046,
+      0.8091539632440382
+    ],
+    "chronic_recall_wilson_95": [
+      0.5391695962082381,
+      0.8629555167798162
+    ],
+    "confusion_matrix": {
+      "fn": 7,
+      "fp": 5,
+      "tn": 7,
+      "tp": 19
+    },
+    "outer_selected_parameter_frequencies": [
+      {
+        "count": 7,
+        "parameters": {
+          "max_depth": 3,
+          "min_samples_leaf": 1,
+          "n_estimators": 50
+        },
+        "selected_index": 0
+      },
+      {
+        "count": 2,
+        "parameters": {
+          "max_depth": 3,
+          "min_samples_leaf": 2,
+          "n_estimators": 50
+        },
+        "selected_index": 1
+      },
+      {
+        "count": 2,
+        "parameters": {
+          "max_depth": 3,
+          "min_samples_leaf": 3,
+          "n_estimators": 50
+        },
+        "selected_index": 2
+      },
+      {
+        "count": 10,
+        "parameters": {
+          "max_depth": 5,
+          "min_samples_leaf": 1,
+          "n_estimators": 50
+        },
+        "selected_index": 3
+      },
+      {
+        "count": 1,
+        "parameters": {
+          "max_depth": 5,
+          "min_samples_leaf": 2,
+          "n_estimators": 50
+        },
+        "selected_index": 4
+      },
+      {
+        "count": 1,
+        "parameters": {
+          "max_depth": 3,
+          "min_samples_leaf": 2,
+          "n_estimators": 100
+        },
+        "selected_index": 10
+      },
+      {
+        "count": 1,
+        "parameters": {
+          "max_depth": 3,
+          "min_samples_leaf": 1,
+          "n_estimators": 200
+        },
+        "selected_index": 18
+      },
+      {
+        "count": 11,
+        "parameters": {
+          "max_depth": 5,
+          "min_samples_leaf": 1,
+          "n_estimators": 200
+        },
+        "selected_index": 21
+      },
+      {
+        "count": 3,
+        "parameters": {
+          "max_depth": 5,
+          "min_samples_leaf": 2,
+          "n_estimators": 200
+        },
+        "selected_index": 22
+      }
+    ]
+  }
+}
